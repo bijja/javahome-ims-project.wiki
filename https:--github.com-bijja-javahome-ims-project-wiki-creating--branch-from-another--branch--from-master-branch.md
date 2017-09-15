@@ -1,1 +1,1 @@
-creating--branch-from-another--branch--from-master-branch
+git checkout -b new_branch existing_branch
